@@ -16,7 +16,8 @@ Installation
    $ pip install bunga
 
 The shell subcommand
---------------------
+-------------hack account
+-------
 
 Connect to your system (in this case the `Monolinux example project`_)
 and execute the ``df`` command.
